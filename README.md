@@ -1,8 +1,8 @@
-# Palworld Discord Players
+# Discord Players
 
-Welcome to the Palworld Discord Players project ! 
+Welcome to the Discord Players project ! 
 
-This TypeScript Discord bot is using RCON to display in-game players using the `/pal_players` command (*editable*), with server version and offline state if needed.
+This TypeScript Discord bot is using RCON to display in-game players using the `/players` command (*editable*), with server version and offline state if needed.
 
 ## Collaboration with VeryGames
 
@@ -33,7 +33,7 @@ run the following commands
 `npm start`
 
 ## How to use the bot ?
-Use `/pal_players` on Discord : *Related to your `.env` configuration*
+Use `/players` on Discord : *Related to your `.env` configuration*
 
-<img width="484" alt="image" src="https://github.com/Salvatore-Als/palworld-discord-players/assets/58212852/61d5d2df-5c16-4c54-8427-f48a974479cd">
+<img width="484" alt="image" src="https://github.com/Salvatore-Als/discord-players/assets/58212852/61d5d2df-5c16-4c54-8427-f48a974479cd">
 
