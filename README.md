@@ -2,7 +2,7 @@
 
 Welcome to the Discord Players project ! 
 
-This TypeScript Discord bot is using RCON to display in-game players using the `/players` command (*editable*), with server version and offline state if needed.
+This TypeScript Discord bot is using Farming Simulator XML Files to display in-game players using the `/players` command (*editable*), with server version and offline state if needed.
 
 ## Collaboration with VeryGames
 
@@ -15,9 +15,7 @@ Before launching the bot, make sure to configure the `.env` file with the necess
 ```env
 DISCORD_TOKEN = "YOUR_DISCORD_TOKEN"
 BOT_PREFIX = "YOUR_BOT_PREFIX"
-SERVER_IP = "YOUR_SERVER_IP"
-RCON_PORT = "YOUR_RCON_PORT"
-RCON_PASSWORD = "YOUR_RCON_PASSWORD"
+SERVER_XML_FILE = "YOUR_SERVER_IP"
 COMMAND_NAME = "YOUR_COMMAND_NAME"
 ```
 
